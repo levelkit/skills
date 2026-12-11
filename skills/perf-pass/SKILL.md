@@ -1,6 +1,6 @@
 ---
 name: perf-pass
-description: Find and fix front-end performance problems that users feel: slow first paint, layout shift, sluggish interactions and janky animation. Use when a page "feels slow", before launch, when Lighthouse or Core Web Vitals are poor, or when adding images, fonts, charts or heavy components.
+description: 'Find and fix front-end performance problems that users feel: slow first paint, layout shift, sluggish interactions and janky animation. Use when a page "feels slow", before launch, when Lighthouse or Core Web Vitals are poor, or when adding images, fonts, charts or heavy components.'
 ---
 
 # Performance pass
